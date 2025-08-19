@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moto Legado</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- O mesmo do index.html -->
+    <header>
+        <div class="logo">
+            <img src="images/logomotolegado.png" alt="Logo Moto Legado"> 
+            <span>Moto Legado</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html" class="ativo">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sessão Filtros -->
+    <section class="filtros">
+      <h2>Filtrar Motos</h2>
+      <form>
+        <!-- Marca -->
+        <label for="marca">Marca:</label>
+        <select name="marca" id="marca">
+          <option value="">Todas</option>
+          <option value="harley">Harley-Davidson</option>
+          <option value="indian">Indian</option>
+          <option value="triumph">Triumph</option>
+        </select>
+
+        <!-- Tipo -->
+        <label for="tipo">Tipo:</label>
+          <select name="tipo" id="tipo">
+          <option value="">Todos</option>
+          <option value="esportiva">Esportiva</option>
+          <option value="custom">Custom</option>
+          <option value="clássica">Clássica</option>
+        </select>
+
+        <!-- Preço -->
+        <label for="preco">Preço até:</label>
+        <select id="preco" name="preco">
+          <option value="">Sem limite</option>
+          <option value="30000">R$ 30.000</option>
+          <option value="60000">R$ 60.000</option>
+          <option value="90000">R$ 90.000</option>
+        </select>
+
+        <button type="submit" class="btn-filtrar">Filtrar</button>
+
+      </form>
+    </section>
+
+    <!-- Grade de produtos -->
+    <section class="grade-produtos">
+      <div class="produtos-imgs">
+        <img src="images/moto_04.png" alt="Harley Davidson 1948" />
+        <h3>Harley Davidson 1948</h3>
+        <p>R$ 85.000</p>
+      </div>
+
+      <div class="produtos-imgs">
+        <img src="images/moto_05.png" alt="Indian Chief 1936" />
+        <h3>Indian Chief 1936</h3>
+        <p>R$ 95.000</p>
+      </div>
+
+      <div class="produtos-imgs">
+        <img src="images/moto_06.png" alt="Triumph Bonneville 1960" />
+        <h3>Triumph Bonneville 1960</h3>
+        <p>R$ 72.000</p>
+      </div>
+
+      <div class="produtos-imgs">
+        <img src="images/moto_07.png" alt="Harley Custom 1975" />
+        <h3>Harley Custom 1975</h3>
+        <p>R$ 78.000</p>
+      </div>
+
+      <div class="produtos-imgs">
+        <img src="images/moto_08.png" alt="Indian Vintage 1942" />
+        <h3>Indian Vintage 1942</h3>
+        <p>R$ 88.000</p>
+      </div>
+      <div class="produtos-imgs">
+        <img src="images/moto_09.png" alt="Triumph Speed 1965" />
+        <h3>Triumph Speed 1965</h3>
+        <p>R$ 70.000</p>
+      </div>    
+    </section>
+
+        <footer>
+        <div>            
+            <div class="info-item">
+                <img src="images/msg.png" alt="Ícone de mensagem">
+                <p>Email: contato@motolegado.com</p>
+            </div>
+
+            <div class="info-item">
+                <img src="images/insta.png" alt="Ícone do Instagram">
+                <p>@MotoLegado</p>
+            </div>    
+
+            <div class="info-item">
+                <img src="images/local.png" alt="Ícone do Local">
+                <p>Rua das Clássicas, 123 - SP</p>
+            </div>         
+        </div>
+        <p>© 2025 Moto Legado. Todos os direitos reservados.</p>
+    </footer>
+  
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato - Moto Legado</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab&display=swap" rel="stylesheet" />
+</head>
+<body>  
+  <header>
+    <div class="logo">
+      <img src="images/logomotolegado.png" alt="Logo Moto Legado">
+      <span>Moto Legado</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="contato.html" class="ativo">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Formulário de contato -->
+  <section class="contato">
+    <h2>Fale Conosco</h2>
+    <form class="formulario-contato">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="assunto">Assunto:</label>
+      <input type="text" id="assunto" name="assunto" required />
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+      <button type="submit" class="btn-clicar">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Bloco com informações de contato -->
+  <section class="info-contato">
+    <h3>Informações da Loja</h3>
+    <p><strong>Endereço:</strong> Rua das Clássicas, 123 - São Paulo, SP</p>
+    <p><strong>Telefone:</strong> (11) 9999-4441</p>
+    <p><strong>E-mail:</strong> contato@motolegado.com</p>
+    <p><strong>Instagram:</strong> @motolegado</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>        
+    <p>© 2025 Moto Legado. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

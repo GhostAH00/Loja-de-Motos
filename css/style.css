@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto Slab', sans-serif;
+    background-color: #f4f1ec;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* cabeçalho */
+header {
+    background-color: #000;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: #fff;
+}
+.logo img {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+/* Menu */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #FFD700;
+}
+
+/* Banner com 3 imagens */
+.banner {
+    /* background-color: aquamarine; */
+    text-align: center;
+    padding: 30px;
+}
+.banner-imgs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.banner-imgs img {
+    width: 30%;
+    border: 5px solid #8B0000;
+    filter: sepia(40%); /* Imagem ainda colorida, mas com tom "quente", amarelado, levemente antigo */
+    border-radius: 5px;
+}
+.banner-texto h1 {
+     ont-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+    color: #8B0000;
+    margin-top: 20px;
+}
+
+/* Botão Clicar*/
+.btn-clicar {
+    background-color: #8B0000;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block; /* Faz o elemento ficar na mesma linha que outros */
+    margin-top: 10px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.btn-clicar:hover {
+  background-color: #FFD700;
+  color: #000;
+}
+
+/* Seção Sobre Nós */
+.sobre {
+  /* background-color: aquamarine; */
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+/* Produtos em destaque */
+.destaques {
+  padding: 40px 20px;
+  background-color: #fff;
+}
+.destaques h2 {
+  text-align: center;
+  color: #8B0000;
+}
+
+/* Seção Produtos em Destaque */
+
+.produtos {
+  /* background-color: aquamarine; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.produtos-imgs {
+  background-color: #f4f1ec;
+  border: 2px solid #555;
+  padding: 15px;
+  width: 300px;
+  text-align: center;
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+.produtos-imgs:hover {
+  transform: scale(1.05);
+  border-color: #8B0000;
+}
+.produtos-imgs img{
+    /* background-color: aquamarine; */
+    width: 100%;
+    border-bottom: 2px solid #ccc;
+}
+
+/* Rodapé */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer {
+    margin: 5px 0;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start; 
+  margin: 5px 0;
+}
+
+.info-item img {
+  width: 20px;
+  height: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .banner-imgs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .banner-imgs img {
+    width: 80%;
+  }
+
+nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+.produtos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+.produto {
+    width: 90%;
+  }
+}
+
+/* terminada */
+
+/* --- Seção de filtros --- */
+.filtros {
+  background-color: #f4f1ec;
+  padding: 20px;
+  max-width: 900px;
+  margin: 30px auto 40px;
+  border: 2px solid #555;
+  border-radius: 5px;
+}
+.filtros h2 {
+  color: #8B0000;
+  font-family: 'Bebas Neue', sans-serif;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.filtros form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.filtros label {
+  font-weight: bold;
+  color: #333;
+  align-self: center;
+}
+.filtros select {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+}
+.filtros .btn-filtrar {
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 8px 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.filtros .btn-filtrar:hover {
+  background-color: #FFD700;
+  color: #000;
+}
+
+/* --- Grade de produtos --- */
+.grade-produtos {
+  max-width: 1100px;
+  margin: 0 auto 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Responsividade da grade e filtros */
+@media (max-width: 1024px) {
+  .grade-produtos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grade-produtos {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filtros label,
+  .filtros select,
+  .filtros .botao {
+    width: 90%;
+    max-width: 350px;
+    margin-bottom: 10px;
+  }
+}
+
+/* Formulário de contato */
+.contato {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f4f1ec;
+  border: 2px solid #555;
+  border-radius: 8px;
+}
+.contato h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+  color: #8B0000;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.formulario-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.formulario-contato label {
+  font-weight: bold;
+  color: #333;
+}
+.formulario-contato input,
+.formulario-contato textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-family: 'Roboto Slab', serif;
+  font-size: 16px;
+  outline: none;
+}
+.formulario-contato .btn-clicar {
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.formulario-contato .btn-clicar:hover {
+  background-color: #FFD700;
+  color: #000;  
+}
+
+/* Informações da loja */
+.info-contato {
+  max-width: 700px;
+  margin: 20px auto 60px;
+  padding: 20px;
+  background-color: #fff8e1;
+  border-left: 4px solid #8B0000;
+  font-family: 'Roboto Slab', serif;
+  color: #333;
+  border-radius: 5px;    
+}
+.info-contato h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #8B0000;
+  margin-bottom: 15px;
+}
+
+.info-contato p {
+  margin-bottom: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .contato-section,
+  .info-contato {
+    margin: 20px 10px;
+    padding: 15px;
+  }
+}
